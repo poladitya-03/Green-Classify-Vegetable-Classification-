@@ -1,8 +1,8 @@
-# GreenSnap 🌿
+# Vegetable Classifier 🌿
 
 ## Overview
 
-**GreenSnap** is a deep learning project designed to classify images of 15 different vegetables using a pre-trained MobileNetV2 model fine-tuned with PyTorch. The project features a user-friendly web interface built with Flask, allowing users to upload vegetable images, view predictions, and see nutritional information. It was developed to assist users in identifying vegetables and learning about their nutritional benefits, with a focus on simplicity and effectiveness.
+**Vegetable Classifier** is a deep learning project designed to classify images of 15 different vegetables using a pre-trained MobileNetV2 model fine-tuned with PyTorch. The project features a user-friendly web interface built with Flask, allowing users to upload vegetable images, view predictions, and see nutritional information. It was developed to assist users in identifying vegetables and learning about their nutritional benefits, with a focus on simplicity and effectiveness.
 
 ### Key Features
 - **Classification**: Identifies 15 vegetable classes with a validation accuracy of 99.50%.
@@ -91,7 +91,7 @@ The model shows excellent generalization, with no signs of overfitting.
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/your-username/GreenSnap.git
+   git clone https://github.com/poladitya-03/Green-Classify-Vegetable-Classification
    cd GreenSnap
    ```
 
@@ -192,9 +192,6 @@ Contributions are welcome! Please follow these steps:
 4. Push to the branch (`git push origin feature/your-feature`).
 5. Open a pull request.
 
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
@@ -203,5 +200,3 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - Dataset sourced from [Kaggle: Vegetable Image Dataset](https://www.kaggle.com/datasets/misrakahmed/vegetable-image-dataset?resource=download).
 
 ---
-
-**Last Updated**: September 18, 2025
