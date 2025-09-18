@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+    <div class="min-h-screen flex flex-col">
+        <!-- Navigation -->
+        <nav class="bg-gray-800 text-white p-4">
+            <div class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold">Vegetable Classifier</h1>
+                <div>
+                    <a href="/" class="px-4 hover:text-blue-400">Home</a>
+                    <a href="/about" class="px-4 hover:text-blue-400">About</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="container mx-auto p-6 flex-grow">
+            <h2 class="text-3xl font-semibold text-blue-600 mb-4">Prediction Results</h2>
+            <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+                <img src="data:image/jpeg;base64,{{ image_data }}" alt="Uploaded Image" class="max-w-xs rounded mb-4">
+                <p class="text-lg"><strong>Prediction:</strong> {{ prediction }} (Confidence: {{ confidence }})</p>
+                <p class="text-lg"><strong>Nutritional Info:</strong></p>
+                <ul class="list-disc pl-5">
+                    <li><strong>Calories:</strong> {{ nutrition.Calories }}</li>
+                    <li><strong>Vitamins:</strong> {{ nutrition.Vitamins }}</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white text-center p-4">
+            <p>&copy; 2025 Vegetable Classifier. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
